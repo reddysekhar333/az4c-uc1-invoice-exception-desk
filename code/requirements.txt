@@ -1,0 +1,5 @@
+# Exact pinned versions (compatible with Python 3.12+)
+pydantic==2.14.4
+httpx==0.29.0
+jsonschema==4.26.0
+pytest==9.2.0

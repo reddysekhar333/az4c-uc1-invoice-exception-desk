@@ -1,0 +1,16 @@
+{
+  "case_id": "UC1-T06",
+  "decision": "escalate",
+  "reason_code": [
+    "DUPLICATE"
+  ],
+  "amount": {
+    "value": 29489.95,
+    "tolerance": 1.0
+  },
+  "must_cite": [
+    "INV-20274",
+    "PAY-9001"
+  ],
+  "needs_human": true
+}
